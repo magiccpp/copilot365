@@ -1,0 +1,7 @@
+node_modules/
+.npm-cache/
+.scratch/
+.copilot365-home/
+*.log
+*.tmp
+*.png
